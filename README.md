@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Aryan7417/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aryan7417/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Aryan7417/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aryan7417/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Aryan7417/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Aryan7417/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aryan7417/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Aryan7417/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
