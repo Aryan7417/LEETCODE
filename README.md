@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aryan7417/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Aryan7417/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aryan7417/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Aryan7417/LEETCODE/tree/master/2301-match-substring-after-replacement) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Aryan7417/LEETCODE/tree/master/0189-rotate-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aryan7417/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Aryan7417/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aryan7417/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aryan7417/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Aryan7417/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Aryan7417/LEETCODE/tree/master/2301-match-substring-after-replacement) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Aryan7417/LEETCODE/tree/master/0189-rotate-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aryan7417/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Simulation
 |  |
 | ------- |
