@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Aryan7417/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Aryan7417/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aryan7417/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Aryan7417/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Aryan7417/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Aryan7417/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Aryan7417/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Aryan7417/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aryan7417/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Depth-First Search
 |  |
@@ -159,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Aryan7417/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Aryan7417/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
